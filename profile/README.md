@@ -1,12 +1,18 @@
 <div align="center">
 
+<a href="https://www.bithost.in/">
+  <img src="https://www.bithost.in/web/image/website/1/logo/BitHost" alt="BitHost" height="90" />
+</a>
+
 # Zhost Consulting Private Limited
 
-### Engineering secure, intelligent and scalable technology
+### Protect. Optimize. Build.
 
 **BitHost is a brand of Zhost Consulting Private Limited.**
 
-We build and deliver software products and technology solutions across **cybersecurity, cloud infrastructure, artificial intelligence, automation, enterprise applications and managed technology services**.
+We build secure software, cloud infrastructure, cybersecurity solutions and practical AI systems for modern businesses.
+
+[BitHost Website](https://www.bithost.in/) · [EWSAF](https://ewsaf.bithost.in/) · [ZScanner](https://zscanner.bithost.in/)
 
 </div>
 
@@ -14,93 +20,147 @@ We build and deliver software products and technology solutions across **cyberse
 
 ## About Us
 
-Zhost Consulting Private Limited is a technology company focused on building practical, secure and scalable systems for businesses and technology teams.
+**Zhost Consulting Private Limited** is a technology company focused on building practical, secure and scalable systems for businesses and technology teams.
 
-Through our **BitHost** brand, we develop products and provide technology services designed to simplify infrastructure operations, strengthen system security, automate business processes and help organisations adopt AI effectively.
+Through **BitHost**, we deliver cybersecurity, cloud and infrastructure engineering, artificial intelligence, automation, software development and enterprise technology services. Our goal is straightforward: solve real technology problems with systems that are secure, maintainable and useful in production.
 
-Our work spans product engineering, cloud and server infrastructure, cybersecurity, AI-powered automation, enterprise integrations and custom software development.
+---
+
+## BitHost Products
+
+### EWSAF — Enterprise Windows Security Audit Framework
+
+A Windows security assessment and auditing platform designed to provide both executive-level visibility and detailed technical findings across Windows systems and Windows Server environments.
+
+**Product:** https://ewsaf.bithost.in/
+
+### ZScanner — Enterprise Web Vulnerability Scanner
+
+A desktop vulnerability assessment platform for web applications, with active scanning modules, evidence-backed findings and security reporting. It is designed to run locally so assessment data does not need to leave the user's environment.
+
+**Product:** https://zscanner.bithost.in/
+
+### WorkiMon
+
+A BitHost product available through the BitHost product ecosystem.
+
+**Product:** https://workimon.bithost.in/
+
+### UseRemote
+
+A BitHost remote-access and tunnelling product for securely reaching services and environments remotely.
+
+**Product:** https://tunnel.bithost.in/
+
+### SoSimple
+
+A BitHost product focused on simplifying technology workflows and user experience.
+
+**Product:** https://sosimple.bithost.in/
+
+### Skillity
+
+A BitHost product within our software and digital platform portfolio.
+
+**Product:** https://skillity.bithost.in/
+
+### Veritas
+
+A BitHost product within our technology platform ecosystem.
+
+**Product:** https://veritas.bithost.in/
+
+### BitHost Cert
+
+A BitHost certification and verification platform.
+
+**Product:** https://cert.bithost.in/
+
+---
 
 ## What BitHost Does
 
-### Cybersecurity & System Auditing
+### Cybersecurity
 
-We build security tooling that helps organisations understand the security posture of their systems, identify configuration risks and turn technical findings into actionable information.
+We help organisations identify security weaknesses, understand their exposure and improve their defensive posture across applications, APIs, infrastructure and connected environments.
 
-**EWSAF — Enterprise Windows Security Audit Framework** is our Windows-focused security auditing solution, designed to provide both executive-level visibility and detailed technical audit information for Windows systems and Windows Server environments.
+Our security services include:
 
-### Cloud & Infrastructure Engineering
+- Cybersecurity VAPT
+- API Security Audits
+- Managed Incident Response
+- OT / ICS Security
+- IoT & Edge Security
+- Windows security auditing
+- Web application vulnerability assessment
 
-BitHost helps organisations design, deploy and operate infrastructure across cloud and server environments. Our work includes deployment architecture, infrastructure automation, server management, monitoring, optimisation and operational reliability.
+### Artificial Intelligence
 
-### Artificial Intelligence & Automation
+We build and integrate AI systems around real operational requirements rather than treating AI as a standalone feature.
 
-We design AI-enabled systems for business and engineering workflows, including intelligent document processing, policy and document assessment, approval workflows, AI assistants and process automation.
+Our AI work includes:
 
-Our focus is on applying AI where it can reduce repetitive work, improve decision support and integrate with existing enterprise workflows.
+- Agentic AI Security
+- Sovereign AI and private LLM infrastructure
+- AI integration into existing applications and workflows
+- Intelligent document processing
+- Policy and document assessment
+- AI-assisted approval workflows
+- Business process automation
 
-### Enterprise Software & Integrations
+### Cloud & Infrastructure
 
-We build custom applications and integration layers for business systems and enterprise platforms, connecting software, APIs, data and workflows into maintainable production systems.
+We design, audit, optimise and operate production infrastructure across cloud and server environments.
+
+Our cloud and infrastructure services include:
+
+- Cloud Audit
+- Cloud Cost Optimisation
+- DevOps & SRE
+- Infrastructure Architecture
+- System Modernisation
+- Compliance Automation
+- Email Migration
+- Infrastructure automation and monitoring
+
+We work across modern cloud and infrastructure environments with an emphasis on security, reliability, cost control and operational simplicity.
 
 ### Software Engineering
 
-Our engineering work covers backend systems, web applications, APIs, databases, DevOps, deployment pipelines and production infrastructure, with an emphasis on maintainability, security and operational simplicity.
+We design and build software that solves specific business and operational problems, covering:
 
----
-
-## Product Focus
-
-### EWSAF
-
-**Enterprise Windows Security Audit Framework**
-
-A Windows security assessment and auditing platform built to make system security information understandable to both technical teams and decision-makers.
-
-EWSAF focuses on security assessment, configuration visibility, audit reporting and actionable findings without requiring organisations to build complex infrastructure around the auditing process.
-
-**Learn more:** https://ewsaf.bithost.in/
-
----
-
-## Areas We Work In
-
-- Cybersecurity and security auditing
-- Windows and Windows Server security
-- Cloud infrastructure and server engineering
-- AI and LLM-powered applications
-- Intelligent document processing
-- Business process automation
-- Enterprise application integration
-- APIs and backend platforms
-- DevOps and deployment automation
-- Monitoring, observability and infrastructure optimisation
-- Custom software development
+- Product development
+- Custom enterprise applications
+- Backend systems and APIs
+- Web applications
+- Enterprise integrations
+- Database architecture
+- DevOps and CI/CD
+- Production deployment
+- Legacy system modernisation
+- AI-assisted code review and production hardening
 
 ---
 
 ## Our Engineering Approach
 
-We aim to build systems that are:
+**Secure by design** — security is an engineering requirement, not a final-stage checklist.
 
-**Secure by design** — security is treated as an engineering requirement rather than an afterthought.
+**Production focused** — architecture, observability, deployment, maintainability and failure handling matter as much as features.
 
-**Operationally practical** — technology should reduce operational complexity, not create unnecessary infrastructure and maintenance overhead.
+**Automation first** — repetitive operational and business processes should be automated where automation improves reliability and efficiency.
 
-**Automation-first** — repetitive operational and business processes should be automated where doing so improves reliability and efficiency.
+**Operationally practical** — infrastructure and software should reduce complexity rather than create unnecessary operational overhead.
 
-**Built for production** — architecture, observability, maintainability, deployment and failure handling are considered alongside features.
-
-**Human-centred** — technical systems and security information should remain understandable and actionable for the people responsible for them.
+**Human centred** — security findings, infrastructure data and software workflows should remain understandable and actionable for the people responsible for them.
 
 ---
 
 ## Open Source & GitHub
 
-This organisation hosts repositories maintained by **Zhost Consulting Private Limited** and the **BitHost** engineering team.
+This organisation hosts repositories maintained by **Zhost Consulting Private Limited** and the **BitHost engineering team**.
 
-Repositories may include open-source projects, product components, engineering utilities, examples, documentation and supporting tools.
-
-We use GitHub as part of our engineering workflow for source control, collaboration, automation and software delivery.
+Our GitHub presence includes product components, open-source projects, engineering utilities, examples, documentation and supporting tools used across cybersecurity, cloud, AI and software engineering.
 
 ---
 
@@ -108,7 +168,7 @@ We use GitHub as part of our engineering workflow for source control, collaborat
 
 **Zhost Consulting Private Limited** is the legal company behind the **BitHost** brand.
 
-BitHost represents our technology products, engineering solutions and customer-facing technology initiatives, while Zhost Consulting Private Limited provides the corporate and organisational foundation behind those activities.
+**BitHost** represents our technology products, engineering solutions, consulting services and customer-facing technology initiatives, while Zhost Consulting Private Limited provides the corporate and organisational foundation behind those activities.
 
 ---
 
@@ -118,5 +178,7 @@ BitHost represents our technology products, engineering solutions and customer-f
 
 **Zhost Consulting Private Limited**  
 **BitHost — Technology Products & Solutions**
+
+https://www.bithost.in/
 
 </div>
